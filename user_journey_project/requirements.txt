@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=1.26
+pydantic>=2.7
+scikit-learn>=1.5
+networkx>=3.2
+plotly>=5.22
+fastapi>=0.111
+uvicorn>=0.30
+python-multipart>=0.0.9
+jinja2>=3.1
+scipy>=1.13
+requests>=2.32
